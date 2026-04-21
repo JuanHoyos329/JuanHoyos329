@@ -47,7 +47,7 @@
 <h3 align="center">📫 Contact Me</h3>
 
 <p align="center">
-  <a href="mailto:juanandres8000@hotmail.com"><img src="https://img.shields.io/badge/Email-1155CC?style=for-the-badge&logo=microsoft-outlook&logoColor=white"></a>
+  <a href="mailto:juannhoyos329@gmail.com"><img src="https://img.shields.io/badge/Email-1155CC?style=for-the-badge&logo=microsoft-outlook&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/juan-andrés-hoyos-rodríguez-b6334828b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
